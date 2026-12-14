@@ -1,7 +1,7 @@
 # ARBuilder
 
 > **This repository is no longer maintained as of December 2026.**
-> Generated code was last tested against stylus-sdk 0.10.0 (default) and 0.8.x/0.9.x. Later Stylus SDK releases (0.10.10 on crates.io as of December 2026) were not tested, so output may not match the current SDK.
+> Generated code targets stylus-sdk 0.10.0 by default, with 0.8.x and 0.9.x also supported. Later Stylus SDK releases (0.10.10 on crates.io as of December 2026) are not covered, so output may not match the current SDK.
 > The hosted service at arbuilder.app may be shut down without notice.
 > Forks are welcome under the existing MIT license.
 
